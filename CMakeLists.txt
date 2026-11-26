@@ -5,11 +5,6 @@ find_package(Python
   REQUIRED COMPONENTS Interpreter Development.Module
   OPTIONAL_COMPONENTS Development.SABIModule)
 
-execute_process(
-  COMMAND "${Python3_EXECUTABLE}" -m nanobind --cmake_dir
-  OUTPUT_STRIP_TRAILING_WHITESPACE OUTPUT_VARIABLE nanobind_ROOT
-)
-
 find_package(nanobind CONFIG REQUIRED)
 
 set(CMAKE_MODULE_PATH ${CMAKE_SOURCE_DIR}/stk/cmake ${CMAKE_MODULE_PATH})
@@ -18,6 +13,8 @@ set(ENABLE_JACK OFF CACHE BOOL "Enable JACK" FORCE)
 set(ENABLE_DS OFF CACHE BOOL "Enable DirectSound API support (windows only)" FORCE)
 set(COMPILE_PROJECTS OFF CACHE BOOL "Compile all the example projects" FORCE)
 
+# The vendored STK still declares CMake 3.1 compatibility.
+set(CMAKE_POLICY_VERSION_MINIMUM 3.5)
 add_subdirectory(stk)
 set_property(TARGET stk PROPERTY POSITION_INDEPENDENT_CODE ON)
 

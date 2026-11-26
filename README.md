@@ -18,7 +18,7 @@ A lot of the functionality of other classes (File IO, Networking) can likely be 
 
 ## Installation
 
-The bindings are available as prebuilt wheels for Linux, Windows and MacOS:
+PyPI provides wheels for CPython 3.10 through 3.15 on Linux, macOS, and Windows. CPython 3.12 and newer use the same stable-ABI wheel.
 
 ```
 pip install synthesistoolkit
@@ -27,7 +27,7 @@ pip install synthesistoolkit
 Alternatively, you can build the bindings from source:
 
 ```
-git clone --recurse-submodules git@github.com:dsuedholt/pystk.git
+git clone --recurse-submodules git@github.com:davidmarttila/pystk.git
 cd pysdt && pip install .
 ```
 
