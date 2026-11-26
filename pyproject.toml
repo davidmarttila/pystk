@@ -9,7 +9,7 @@ description = "Python bindings for the Synthesis ToolKit in C++ (STK)"
 readme = "README.md"
 name = "synthesistoolkit"
 requires-python = ">=3.10"
-version = "0.0.1"
+version = "0.0.2"
 classifiers = [
     "License :: OSI Approved :: GNU General Public License v3 (GPLv3)",
     "Programming Language :: Python :: 3 :: Only",
@@ -41,7 +41,7 @@ sdist.exclude = [".github"]
 # Necessary to see build output from the actual compilation
 build-verbosity = 1
 build-frontend = "build[uv]"
-build = "cp3{10,11,12,13,14,15}-*"
+build = "cp3{10,11,12,13,14,15}-* cp3{14,15}t-*"
 skip = "*musllinux*"
 
 test-command = "pytest {project}/tests"

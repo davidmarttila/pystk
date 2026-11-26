@@ -18,7 +18,7 @@ A lot of the functionality of other classes (File IO, Networking) can likely be 
 
 ## Installation
 
-PyPI provides wheels for CPython 3.10 through 3.15 on Linux, macOS, and Windows. CPython 3.12 and newer use the same stable-ABI wheel.
+PyPI provides wheels for CPython 3.10 through 3.15 on Linux, macOS, and Windows. Standard CPython 3.12 and newer use the same stable-ABI wheel. Free-threaded CPython 3.14t and 3.15t have separate wheels. Importing the native extension enables the GIL.
 
 ```
 pip install synthesistoolkit
